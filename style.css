@@ -1,0 +1,50 @@
+body {
+    position: relative;
+    width: 1400px;
+    height: 700px;
+}
+
+.box {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+.box {
+    animation-name: animation;
+    animation-duration: 3000ms;
+    animation-iteration-count: infinite;
+}
+
+@keyframes animation {
+    0% {
+        top: 0%;
+        left: 0%;
+        background-color: red;
+    }
+
+    25% {
+        top: 100%;
+        left: 0%;
+        background-color: blue;
+    }
+    
+    50% {
+        top: 100%;
+        left: 100%;
+        background-color: green;
+    }
+
+    75% {
+        top: 0%;
+        left: 100%;
+        background-color: rgb(233, 249, 1);
+    }
+
+    100% {
+        top: 0%;
+        left: 0%;
+        background-color: red;
+    }
+}
